@@ -1,0 +1,44 @@
+index.html
+
+ŰRKUTATÁS
+Az űrkutatás története
+Űrkutatás Magyarországon
+Statisztikák
+Az űrkutatás története
+Űrkutatás
+Az űrkutatás az emberiség egyik legnagyobb tudományos vállalkozása. Az első mesterséges holdat 1957-ben juttatták Föld körüli pályára.
+
+Azóta számos űrszonda, műhold és emberes küldetés segítette a világegyetem megismerését.
+
+Szputnyik–1
+Apollo-program
+Nemzetközi Űrállomás
+Űrkutatás Magyarországon
+Magyarország aktívan részt vesz az űrkutatásban műszerekkel, fejlesztésekkel és kutatásokkal.
+
+Farkas Bertalan volt az első magyar űrhajós, aki 1980-ban jutott az űrbe.
+
+BME műholdfejlesztések
+Magyar kutatók az ESA-ban
+SMOG műholdak
+Statisztikák
+Az űrkutatás számszerű adatai jól mutatják a fejlődés ütemét.
+
+Statisztikák megtekintése táblázatban
+
+Űrkutatás
+
+statisztikak.html
+
+ŰRKUTATÁS – STATISZTIKÁK
+Főoldal
+Történet
+Magyar űrkutatás
+Űrkutatási adatok
+Ország	Indítások száma	Év
+USA	135	2022
+Oroszország	121	2022
+Kína	64	2022
+Európai Unió	22	2022
+India	5	2022
+© Űrkutatás – Statisztikák
